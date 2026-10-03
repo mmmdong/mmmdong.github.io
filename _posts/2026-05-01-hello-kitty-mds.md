@@ -12,7 +12,7 @@ icons:
 tags: [Unity, CSharp, UniTask, DOTween, Spine, SocketIO, HybridCLR]
 excerpt: "산리오 IP 머지 퍼즐. 이미 서비스 중인 타이틀에 라이브 이벤트 컨텐츠 5종을 얹었습니다. 본편 공용 코드를 건드리지 않는 additive 설계와, 서버 권위와 클라이언트 시뮬레이션의 경계 설계가 축이었습니다."
 stats:
-  - {k: 운영, v: "2026.05 ~ 재직 중"}
+  - {k: 운영, v: "2026.05 ~ 09"}
   - {k: 평점, v: "4.3 (AOS) · 4.1 (iOS)"}
   - {k: 다운로드, v: "100만+"}
   - {k: 플랫폼, v: "Android · iOS"}
@@ -27,7 +27,7 @@ feature: assets/img/portfolio/hello-kitty-mds.jpg
 <div class="pf-panel">
   <table>
     <tr><td><strong>프로젝트 유형</strong></td><td>상용 서비스 · 라이브 이벤트 컨텐츠 개발</td></tr>
-    <tr><td><strong>기간</strong></td><td>2026.05 ~ 재직 중</td></tr>
+    <tr><td><strong>기간</strong></td><td>2026.05 ~ 2026.09 (5개월)</td></tr>
     <tr><td><strong>사용 소프트웨어</strong></td><td>Unity, Git</td></tr>
     <tr><td><strong>사용 언어 · 스택</strong></td><td>C#, UniTask, DOTween, Spine, SocketIO, CSV TableManager, HybridCLR</td></tr>
     <tr><td><strong>담당 역할</strong></td><td>라이브 이벤트 컨텐츠 5종 클라이언트 구현 참여 (64개 파일 / 24,179 라인)</td></tr>
