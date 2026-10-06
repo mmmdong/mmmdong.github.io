@@ -34,6 +34,7 @@ comments: false
 
 **총 4년 10개월** · Unity 클라이언트 개발
 
+{% if site.show_act_games %}
 ### ACT Games (에이시티 게임즈)
 
 **2026.05 ~ 2026.09** · 산리오 IP 기반 머지 게임 라이브 서비스
@@ -46,10 +47,11 @@ comments: false
 - 매니저가 구현체가 아닌 인터페이스에만 의존하는 DIP 분리로 컨텐츠 간 결합도 제거
 - 운영 중인 본편 공용 코드를 수정하지 않는 additive 설계로 라이브 리스크 차단
 - 스택: C#, UniTask, DOTween, Spine, SocketIO, CSV TableManager, HybridCLR
+{% endif %}
 
 ### Voyager Inc.
 
-**2025.10 ~ 2026.03** · 14명 (기획 1, 아트 4, 클라 4, 서버 5) · 프로젝트 참여 2025.12 ~ 2026.03
+**2025.10 ~ 2026.03** · 14명 (기획 1, 아트 4, 클라 4, 서버 5) · 프로젝트 참여 2025.12 ~ 2026.03 · **회사 폐업**
 
 - **[Eterna AI]({{ site.baseurl }}/portfolio/eterna/)** — AI 대화형 라이프스타일 플랫폼 · AOS / iOS / Windows Steam 멀티플랫폼
 {: .cv-project}
@@ -58,6 +60,7 @@ comments: false
 - 플랫폼 추상화로 모바일의 문자열 인증과 Steam 의 비동기 티켓 인증을 하나로 흡수
 - 스택: C#, Steamworks SDK, Steam API, Unity IAP, LLM/BYOK, Speech(iOS), Groovy
 - 서비스 종료(Sunsetting) 프로세스 대응 및 유저 데이터 자산 보호
+- **회사 폐업** — 서비스 종료 후 Voyager Inc. 폐업
 
 ### 드림플레이 게임즈 (DP 스튜디오 · 게임크리 스튜디오)
 
