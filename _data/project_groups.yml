@@ -20,6 +20,10 @@
   name: Social
   note: AI 대화형 라이프스타일 플랫폼 · 멀티플랫폼
 
+- id: puzzle
+  name: Puzzle
+  note: 로직 퍼즐 · 1인 개발
+
 - id: etc
   name: ETC
   note: 개인 프로젝트와 습작
