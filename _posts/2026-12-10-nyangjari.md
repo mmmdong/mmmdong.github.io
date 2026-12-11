@@ -29,6 +29,7 @@ feature: assets/img/portfolio/nyangjari.jpg
     <tr><td><strong>사용 언어 · 스택</strong></td><td>C#, VContainer, R3, UniTask, DOTween, Unity Localization, Addressables, Mobile Notifications, Unity Test Framework</td></tr>
     <tr><td><strong>담당 역할</strong></td><td>퍼즐 규칙 · 솔버 · 레벨 생성기 · 힌트 · 메타(수집 / 방 꾸미기 / 데일리 / 이벤트) · UI 전체</td></tr>
     <tr><td><strong>성과</strong></td><td>레벨 1,625개 (메인 1,000 · 데일리 365 · 이벤트 60 · 두 마리 200) &nbsp;|&nbsp; 🌏 한국어 · English · 日本語 &nbsp;|&nbsp; 테스트 190여 건</td></tr>
+    <tr><td><strong>코드</strong></td><td><a href="https://github.com/mmmdong/portfolio-code/tree/main/nyangjari">GitHub</a> — 솔버 · 레벨 생성기 · 힌트 · 제스처 · 테스트 (13개 파일)</td></tr>
   </table>
 </div>
 
